@@ -6,15 +6,17 @@
   <title>Мікроконтролери для початківців</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="light-theme">
   <header class="site-header">
     <h1>Мікроконтролери для початківців</h1>
+    <button id="theme-toggle" class="theme-button" type="button" aria-pressed="false">Змінити тему</button>
     <nav aria-label="Основна навігація">
       <ul class="nav-list">
         <li><a href="#intro">Про сторінку</a></li>
         <li><a href="#start">З чого почати</a></li>
         <li><a href="#projects">Перші проєкти</a></li>
         <li><a href="#links">Корисні посилання</a></li>
+        <li><a href="#interactive">Інтерактив</a></li>
       </ul>
     </nav>
   </header>
@@ -58,10 +60,65 @@
         <li><a href="https://validator.w3.org/">Валідатор W3C</a></li>
       </ul>
     </section>
+
+    <section id="interactive" class="card">
+      <h2>Інтерактив</h2>
+
+      <h3>Привітання</h3>
+      <div class="field">
+        <label for="visitor-name">Ім'я</label>
+        <input id="visitor-name" type="text" autocomplete="given-name">
+      </div>
+      <p id="greeting" class="greeting" aria-live="polite"></p>
+
+      <h3>Коментарі</h3>
+      <form id="comment-form" class="comment-form">
+        <div class="field">
+          <label for="comment-author">Ім'я автора</label>
+          <input id="comment-author" name="author" required>
+        </div>
+        <div class="field">
+          <label for="comment-text">Коментар</label>
+          <textarea id="comment-text" name="comment" rows="3" required></textarea>
+        </div>
+        <button type="submit">Додати</button>
+      </form>
+      <ul id="comments" class="comment-list"></ul>
+
+      <h3>Завантаження HTML-фрагмента</h3>
+      <div class="field">
+        <label for="html-source">Джерело</label>
+        <select id="html-source">
+          <option value="https://web2025-test-data.ikto.net/news-block.html">Блок новин</option>
+          <option value="https://web2025-test-data.ikto.net/autumn-note.html">Осіння нотатка</option>
+          <option value="https://web2025-test-data.ikto.net/greeting-card.html">Вітальна листівка</option>
+          <option value="https://web2025-test-data.ikto.net/motivation.html">Мотивація</option>
+          <option value="https://web2025-test-data.ikto.net/traveler-greeting.html">Привітання мандрівнику</option>
+        </select>
+      </div>
+      <button id="load-html" type="button">Завантажити HTML</button>
+      <p id="html-status" class="status" role="status"></p>
+      <div id="html-content" class="loaded-content"></div>
+
+      <h3>Завантаження списку з JSON</h3>
+      <div class="field">
+        <label for="json-source">Джерело</label>
+        <select id="json-source">
+          <option value="https://web2025-test-data.ikto.net/comments.json">Коментарі</option>
+          <option value="https://web2025-test-data.ikto.net/news.json">Новини</option>
+          <option value="https://web2025-test-data.ikto.net/schedule.json">Розклад</option>
+        </select>
+      </div>
+      <button id="load-json" type="button">Завантажити JSON</button>
+      <p id="json-status" class="status" role="status"></p>
+      <ul id="json-content" class="comment-list"></ul>
+    </section>
   </main>
 
   <footer class="site-footer">
     <p>Навчальна вебсторінка. Дякончук Дмитро, 2026.</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
