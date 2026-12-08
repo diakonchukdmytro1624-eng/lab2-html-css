@@ -231,6 +231,11 @@ button:hover {
   background: #10375c;
 }
 
+.theme-button:hover {
+  color: #10375c;
+  background: #ffe39a;
+}
+
 button:disabled {
   cursor: wait;
   opacity: 0.6;
