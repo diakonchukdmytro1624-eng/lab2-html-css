@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#e8eef4"/>
+  <rect x="90" y="60" width="460" height="240" rx="18" fill="#1b6e5a"/>
+  <rect x="100" y="70" width="440" height="220" rx="12" fill="none" stroke="#2f8f76" stroke-width="2"/>
+  <g fill="#222">
+    <rect x="70" y="110" width="70" height="56" rx="4" fill="#b8bec6"/>
+    <rect x="78" y="120" width="54" height="36" rx="3" fill="#8b929b"/>
+  </g>
+  <rect x="270" y="130" width="120" height="100" rx="6" fill="#222831"/>
+  <g fill="#c9ced6">
+    <rect x="280" y="120" width="6" height="10"/><rect x="298" y="120" width="6" height="10"/><rect x="316" y="120" width="6" height="10"/><rect x="334" y="120" width="6" height="10"/><rect x="352" y="120" width="6" height="10"/><rect x="370" y="120" width="6" height="10"/>
+    <rect x="280" y="230" width="6" height="10"/><rect x="298" y="230" width="6" height="10"/><rect x="316" y="230" width="6" height="10"/><rect x="334" y="230" width="6" height="10"/><rect x="352" y="230" width="6" height="10"/><rect x="370" y="230" width="6" height="10"/>
+  </g>
+  <text x="330" y="186" font-family="Arial, sans-serif" font-size="16" fill="#9aa3ad" text-anchor="middle">MCU</text>
+  <g fill="#111">
+    <rect x="200" y="78" width="320" height="18" rx="3"/>
+    <rect x="200" y="264" width="320" height="18" rx="3"/>
+  </g>
+  <g fill="#d4a72c">
+    <circle cx="212" cy="87" r="4"/><circle cx="232" cy="87" r="4"/><circle cx="252" cy="87" r="4"/><circle cx="272" cy="87" r="4"/><circle cx="292" cy="87" r="4"/><circle cx="312" cy="87" r="4"/><circle cx="332" cy="87" r="4"/><circle cx="352" cy="87" r="4"/><circle cx="372" cy="87" r="4"/><circle cx="392" cy="87" r="4"/><circle cx="412" cy="87" r="4"/><circle cx="432" cy="87" r="4"/><circle cx="452" cy="87" r="4"/><circle cx="472" cy="87" r="4"/><circle cx="492" cy="87" r="4"/><circle cx="508" cy="87" r="4"/>
+    <circle cx="212" cy="273" r="4"/><circle cx="232" cy="273" r="4"/><circle cx="252" cy="273" r="4"/><circle cx="272" cy="273" r="4"/><circle cx="292" cy="273" r="4"/><circle cx="312" cy="273" r="4"/><circle cx="332" cy="273" r="4"/><circle cx="352" cy="273" r="4"/><circle cx="372" cy="273" r="4"/><circle cx="392" cy="273" r="4"/><circle cx="412" cy="273" r="4"/><circle cx="432" cy="273" r="4"/><circle cx="452" cy="273" r="4"/><circle cx="472" cy="273" r="4"/><circle cx="492" cy="273" r="4"/><circle cx="508" cy="273" r="4"/>
+  </g>
+  <rect x="440" y="140" width="22" height="14" rx="3" fill="#ffd166"/>
+  <circle cx="451" cy="147" r="14" fill="#ffd166" opacity="0.35"/>
+  <rect x="180" y="200" width="40" height="40" rx="20" fill="#c0c6ce"/>
+  <circle cx="200" cy="220" r="10" fill="#7d858f"/>
+</svg>

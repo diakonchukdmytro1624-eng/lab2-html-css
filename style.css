@@ -1,0 +1,233 @@
+/* Базові налаштування */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%; /* 1rem = 16px за замовчуванням браузера */
+}
+
+body {
+  margin: 1.25rem;
+  font-family: Arial, "Helvetica Neue", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1f2933;
+  background: #f0f0f0;
+}
+
+/* Шапка і навігація */
+.site-header {
+  max-width: 60rem;
+  margin: 0 auto 1.5rem;
+  padding: 1.5rem;
+  background: #10375c;
+  border-radius: 0.5rem;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 2rem;
+  line-height: 1.2;
+  color: #ffffff;
+  text-align: center;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 0.25rem;
+}
+
+/* Основний вміст */
+main {
+  width: 100%;
+  max-width: 60rem;
+  margin-inline: auto;
+}
+
+.card {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #999999;
+  border-radius: 0.5rem;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  color: darkblue;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+.note {
+  padding: 0.75rem 1rem;
+  color: darkgreen;
+  background: #eef7ee;
+  border-left: 0.25rem solid darkgreen;
+}
+
+figure {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: #52606d;
+}
+
+ul,
+ol {
+  padding-left: 1.5rem;
+}
+
+li {
+  margin-bottom: 0.25rem;
+}
+
+/* Посилання: наведення і клавіатурний фокус */
+a {
+  color: #0b5cad;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: darkred;
+}
+
+.nav-list a:hover {
+  color: #ffffff;
+  background: #1e5a8f;
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid darkblue;
+  outline-offset: 3px;
+}
+
+.nav-list a:focus-visible {
+  outline-color: #ffd166;
+}
+
+/* Підвал */
+.site-footer {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+  font-size: 0.875rem;
+  text-align: center;
+  color: #52606d;
+  border-top: 1px solid #999999;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Планшети і вузькі вікна */
+@media (max-width: 768px) {
+  body {
+    margin: 0.75rem;
+  }
+
+  h1 {
+    font-size: 1.5rem; /* 24px замість 32px */
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+}
+
+/* Телефони */
+@media (max-width: 480px) {
+  .site-header {
+    padding: 1rem;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    text-align: center;
+  }
+
+  .nav-list a {
+    display: block;
+    padding: 0.5rem;
+    background: #1e5a8f;
+  }
+}
+
+/* Друк */
+@media print {
+  body {
+    margin: 0;
+    color: black;
+    background: white;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .site-header {
+    padding: 0;
+    background: none;
+  }
+
+  h1,
+  h2 {
+    color: black;
+  }
+
+  .card {
+    border: none;
+    padding: 0;
+    break-inside: avoid;
+  }
+
+  .note {
+    color: black;
+    background: none;
+    border-left-color: black;
+  }
+
+  a {
+    color: black;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+  }
+}
